@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programa Final - Frutas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Listado de frutas</h1>
+        <p>Selecciona una fruta para ver su nombre en inglés y su imagen.</p>
+
+        <label for="frutas">Frutas:</label>
+        <select id="frutas" onchange="mostrarFruta()">
+            <option value="">-- Elige una fruta --</option>
+            <option value="0">Manzana</option>
+            <option value="1">Naranja</option>
+            <option value="2">Plátano</option>
+            <option value="3">Fresa</option>
+            <option value="4">Uva</option>
+            <option value="5">Sandía</option>
+            <option value="6">Melón</option>
+            <option value="7">Piña</option>
+            <option value="8">Mango</option>
+            <option value="9">Cereza</option>
+            <option value="10">Limón</option>
+            <option value="11">Lima</option>
+            <option value="12">Durazno</option>
+            <option value="13">Pera</option>
+            <option value="14">Kiwi</option>
+            <option value="15">Arándano</option>
+            <option value="16">Frambuesa</option>
+            <option value="17">Papaya</option>
+            <option value="18">Coco</option>
+            <option value="19">Granada</option>
+        </select>
+
+        <div id="resultado" class="resultado">
+            <img id="imagen-fruta" src="" alt="Fruta">
+            <h2 id="nombre-espanol"></h2>
+            <p id="nombre-ingles"></p>
+        </div>
+    </div>
+
+    <script src="JS/script.js"></script>
+</body>
+</html>
